@@ -1,0 +1,65 @@
+/* Fonte e reset */
+body {
+margin: 0;
+padding: 0;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: url('images/corvo1.jpg') repeat, linear-gradient(to bottom, #2b0000, #000);
+background-blend-mode: overlay;
+color: #f2f2f2;
+}
+
+/* Cabeçalho */
+header {
+text-align: center;
+padding: 40px 20px;
+background: rgba(0, 0, 0, 0.7);
+border-bottom: 2px solid crimson;
+}
+
+h1 {
+font-size: 3em;
+color: crimson;
+text-shadow: 2px 2px 5px black;
+}
+
+p {
+font-size: 1.2em;
+}
+
+/* Container principal */
+.container {
+max-width: 900px;
+margin: auto;
+padding: 20px;
+background: rgba(20, 0, 0, 0.8);
+box-shadow: 0 0 20px crimson;
+border-radius: 10px;
+}
+
+/* Seções */
+h2 {
+color: #ff4c4c;
+border-bottom: 1px solid crimson;
+padding-bottom: 5px;
+margin-top: 30px;
+}
+
+ul {
+list-style: square;
+padding-left: 20px;
+}
+
+/* Sharingan decorativo */
+.sharingan {
+background: url('images/foto_.jpg') no-repeat center;
+background-size: contain;
+height: 100px;
+margin: 20px auto;
+}
+
+ /* Rodapé */
+footer {
+text-align: center;
+padding: 20px;
+font-size: 0.9em; color: #aaa;
+}
